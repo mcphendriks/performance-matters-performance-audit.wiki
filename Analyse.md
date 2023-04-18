@@ -22,7 +22,7 @@ Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://page
 
 | Analyse Metrics | Bevindingen | Verbetering |
 | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  |Content Cell  |
+| LCP  |  Beperkt niet gebruik van JS / Afbeelding voor Grootste weergave met content (LCP) is geladen met lazy loading | Als JS de weergave blokkeert, moet de browser het script downloaden, parseren, compileren en evalueren voordat de browser verder kan gaan met al het andere werk dat nodig is om de pagina weer te geven. |
 | Content Cell  | Content Cell  |Content Cell  |
 | Content Cell  | Content Cell  |Content Cell  |
 

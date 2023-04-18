@@ -131,6 +131,7 @@ Waarom is dit zo belangrijk? Hoe Langer de het duurt voordat de website is ingel
 
 #### Bronnen onderzoekfase: 
 - [Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
+- [Wat is het verschil tussen mb en gb](https://verschiltussen.com/wat-is-het-verschil-tussen-mb-en-gb/)
 
 
 

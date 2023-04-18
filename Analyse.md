@@ -3,20 +3,31 @@
 
 ## Doel van deze opdracht
 
+Leerdoel: Optimizing the Critical render om de renderpresentaties te verbeteren
+
+Einddoel: Het verbeteren van de render presentaties van de site om de conversiepercentage verbeteren.
+
 In deze opdracht ga je leren een Performance Audit te doen met PageSpeed Insights, een open-source tool om de performance van websites te testen en te verbeteren. 
 
 ## Werkwijze
 
 Opdracht: Doe een Performance Audit op een bestaande website. Gebruik PageSpeed Insights om de audit (test/beoordeling) te doen en documenteer de bevindingen en wat zou kunnen worden verbeterd. 
 
+
 ### Analyse
+Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://pagespeed.web.dev) om de performance van een bestaande website te testen. In de tabel staan de bevindingen gedocumenteerd.
 
-Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaande website om een Performance Audit voor te doen. Het is interessant om een website te analyseren die niet goed _performed_. Eerst doe je een audit en daarna ge je bekijken hoe de performance zou kunnen worden verbeterd. Na de analyse documenteer je je bevindingen in de Wiki. 
+**Link resultaten:** [Link](https://pagespeed.web.dev/analysis/https-www-dytter-com/q67no8y6g3?form_factor=mobile)
 
 
-1. Ga naar [PageSpeed Insights](https://pagespeed.web.dev)
-2. Vul de url in van de website waarvan je de performance wil testen en klik op _Analyze_
-3. Kopieer, als de analyse klaar is, de link naar de resultaten van de analyse ('Copy link'-button rechtsbovenaan de pagina) en vermeld de link bij je documentatie in de Wiki van de leertaak
+| Analyse Metrics | Bevindingen | Verbetering |
+| ------------- | ------------- |------------- |
+| Content Cell  | Content Cell  |Content Cell  |
+| Content Cell  | Content Cell  |Content Cell  |
+| Content Cell  | Content Cell  |Content Cell  |
+
+
+
 4. Analyseer deze Metrics:
     - Largest Contentful Paint (LCP)
     - Cumulative Layout Shift (CLS)
@@ -34,11 +45,103 @@ Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaan
 - [Metrics - Measuring performance and user experience](https://web.dev/metrics/)
 - [Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
 
+## Onderzoek Web performance
+
+
+**1. Wat is web performance?**
+
+Web performance is hoelang het duurt voordat de website gelaten is, interactief en responsive wordt. Daarnaast nog een wat inhoudelijke gebruikersinteracties: 
+
+***
+
+**1. laadtijd verkorten** 
+Hoelang duurt het voordat we bestanden die nodig zijn om te de website te downloaden, worden gedownload naar de computer van de gebruiker. 
+dit komt meestal door [Latency](https://developer.mozilla.org/en-US/docs/Web/Performance/Understanding_latency). Latency is de tijd die nodig is om een datapakket nodig heeft om van de bron naar bestemming te reizen. Hoe lager de latency, hoe sneller de reactietijd en hoe beter de gebruikerservaring. 
+
+- Oplossing: 
+
+-- Verminder het aantal HTTP-verzoeken, dit kan worden gedaan door afbeeldingen samen te voegen.
+
+-- Optimaliseer afbeeldingen, de groote van het bestand verminderen, Dit kan worden bereikt door bijvoorbeeld de bestandsgrootte te 
+verminderen door het formaat te wijzigen, het aantal kleuren te verminderen en het gebruik van het juiste bestandsformaat.
+
+-- Verminder het aantal externe bronnen: Het gebruik van externe bronnen zoals scripts, stijlen en afbeeldingen van andere domeinen kan de laadtijd van uw website vertragen. 
+
+-- het gebruik van een CDN kan helpen om de laadtijd van een website te versnellen door de inhoud van de website te leveren vanaf een server die zich dichter bij de gebruiker bevindt en door het gebruik van caching en load balancing technologieën.
+
+***
+
+**2. Website zo snel mogelijk bruikbaar maken**
+
+Zorg ervoor dat de website zo snel mogelijk bruikbaar is voor de gebruiker door de assets in een logische volgorde te laden, zodat de gebruiker snel aan de slag kan. Andere assets kunnen dan in de achtergrond blijven laden. Soms worden assets pas geladen wanneer ze daadwerkelijk nodig zijn, dit heet lazy loading. De meting van hoe lang het duurt voordat de website bruikbaar is nadat deze begint te laden, wordt de tijd tot interactie genoemd. 
+
+***
+
+**4. Perceived performance**
+
+Hoe snel een website lijkt voor de gebruiker heeft meer impact op de gebruikerservaring dan hoe snel de website daadwerkelijk is. Hoe de prestaties door de gebruiker worden ervaren, is even belangrijk, of misschien zelfs belangrijker, dan enige objectieve statistiek.
+
+Conclusie hou dus de gebruiker betrokken terwijl ze wachten door bijvoorbeeld een laad spinner te laten zien, of een reeks nuttige hints en tips (of grappen, of wat dan ook dat passend is).
+
+**- Critical Rendering path** 
+
+Wat? =  is de reeks stappen die de browser moet nemen om een webpagina te laden en te renderen. Om de HTML CSS EN JS om te zetten in pixel van het scherm
+
+Hoe? =  Om de reek stappen die de browers neemt om de webpagina in te laten en de HTML CSS Js om te zetten in de pixel van het scherm, moeten we aantal stappen doorlopen:
+
+_**stap 1:  Process HTML markup and build DOM tree:**_ 
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/232712541-88f7ebb2-89b3-4625-895d-4a179a4b5f8d.jpg">
+
+_**stap 2:  Process CSS markup and build CSSDOM tree:**_ 
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/232713088-e6b67f57-0729-4f02-8f8f-719bc07e1851.jpg">
+
+_**stap 3:  Combine Dom and CSSOm into render Tree:**_ 
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/232713454-4ac324f5-0719-4efa-a739-30ad7a7d2406.jpg">
+
+_**stap 4:  Run Layout on render tree to compute geometry of each node:**_ 
+
+_**stap 5:  Finally pain the individual nodes to the screen:**_ 
+
+
+**CORE WEB VITALS (the metric that matters the most for raking.**
+
+Er is geen enkele statistiek of test die op een site kan worden uitgevoerd om te evalueren hoe een gebruiker zich "voelt". Er zijn echter een aantal statistieken die "nuttige indicatoren" kunnen zijn:
+
+<img width="500" src="https://user-images.githubusercontent.com/106346778/232715717-bfddb08f-2233-49f1-ba55-b0776210dfd0.jpg">
+
+***
+
+**3. Smoothness en interactiviteit**
+
+Voelt de applicatie betrouwbaar en plezierig om te gebruiken? 
+Is het scrollen soepel? Kunnen knoppen worden ingedrukt? 
+Openen pop-ups snel en zijn de animaties vloeiend? 
+
+Er zijn veel best practices om te overwegen bij het maken van apps die soepel aanvoelen, zoals het gebruik van CSS-animaties in plaats van JavaScript-animaties en het minimaliseren van het aantal repaints dat nodig is door veranderingen in de DOM.
+
+Dit kan onder andere worden bereikt door het minimaliseren van het aantal repaints dat nodig is en het gebruik van CSS-animaties in plaats van JavaScript-animaties.
+
+***
+
+**Conclusie**
+Waarom is dit zo belangrijk? Hoe Langer de het duurt voordat de website is ingeladen, hoe snel de gebruikers de website verlaten. 
+
+#### Bronnen onderzoekfase: 
+- [Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
+
+
+
+
+
+
 ## Criteria
 
 P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting.
 
 Deze opdracht is done als:
 
-- [ ] Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan
-- [ ] Het onderzoek is gedocumenteerd in de Wiki van de leertaak
+- [✅] Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan
+- [✅ ] Het onderzoek is gedocumenteerd in de Wiki van de leertaak

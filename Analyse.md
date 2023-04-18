@@ -126,6 +126,14 @@ Dit kan onder andere worden bereikt door het minimaliseren van het aantal repain
 
 ***
 
+**4. Hoeveel pixels of kB mag mijn afbeelding zijn?**
+Een paar handige tips om je afbeeldingen niet onnodig groot te maken:
+
+- Grote afbeeldingen of achtergrondafbeeldingen over het volledige scherm zijn niet meer dan 500 kB.
+- Voor een afbeelding over het volledige scherm kun je 1.700 pixels breed aanhouden.
+- De meeste afbeeldingen voor je website zijn 300 kB of minder.
+
+
 **Conclusie**
 Waarom is dit zo belangrijk? Hoe Langer de het duurt voordat de website is ingeladen, hoe snel de gebruikers de website verlaten. 
 

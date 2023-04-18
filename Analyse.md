@@ -63,7 +63,7 @@ dit komt meestal door [Latency](https://developer.mozilla.org/en-US/docs/Web/Per
 -- Verminder het aantal HTTP-verzoeken, dit kan worden gedaan door afbeeldingen samen te voegen.
 
 -- Optimaliseer afbeeldingen, de groote van het bestand verminderen, Dit kan worden bereikt door bijvoorbeeld de bestandsgrootte te 
-verminderen door het formaat te wijzigen, het aantal kleuren te verminderen en het gebruik van het juiste bestandsformaat.
+verminderen door het formaat te wijzigen, het aantal kleuren te verminderen en het gebruik van het juiste bestandsformaat. (Een richtlijn is om afbeeldingen onder de 100 KB te houden voor optimale laadtijden.)
 
 -- Verminder het aantal externe bronnen: Het gebruik van externe bronnen zoals scripts, stijlen en afbeeldingen van andere domeinen kan de laadtijd van uw website vertragen. 
 

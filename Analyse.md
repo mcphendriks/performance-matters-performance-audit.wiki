@@ -24,7 +24,13 @@ Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://page
 | ------------- | ------------- |------------- |
 | LCP  |  Beperkt niet gebruik van JS / Afbeelding voor Grootste weergave met content (LCP) is geladen met lazy loading | Als JS de weergave blokkeert, moet de browser het script downloaden, parseren, compileren en evalueren voordat de browser verder kan gaan met al het andere werk dat nodig is om de pagina weer te geven. |
 | CLS | Afbeeldingselementen hebben geen width en height | De width en height in de html tag verwerken kan ervoor zorgen dat de afbeelding sneller wordt in geladen.   |
-| Content Cell  | Content Cell  |Content Cell  |
+| FCP  | Beperken van CSS: Bron: [(Link)](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=lr) & Doorlinken van kritieke verzoeken voorkomen  | [Bron view unused CSS] Overbodig css properties vermijden. (https://developer.chrome.com/docs/devtools/css/reference/#coverage)  |
+| SI  | Content Cell  |Content Cell  |
+| TBT  | Content Cell  |Content Cell  |
+
+
+
+<img width="500" alt="Screenshot 2023-04-20 at 20 12 15" src="https://user-images.githubusercontent.com/106346778/233452267-5197f538-f23a-490c-8daf-ffb52b1123bd.png">
 
 
 

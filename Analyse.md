@@ -23,9 +23,9 @@ Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://page
 | Analyse Metrics | Bevindingen | Verbetering |
 | ------------- | ------------- |------------- |
 |LCP| De pagina heeft een LCP van 2,4 s en moet minstens 2.5s zijn om een goede gebruikerservaring te bieden. Dit zou nog verbeterd kunnen worden. In de diagnose staat dat de Afbeelding voor Grootste weergave met content (LCP) is geladen met lazy loading. Daarnaast kan het gebruik van CSS en JS beperkt worden. <img width="400" alt="Screenshot 2023-04-20 at 20 21 09" src="https://user-images.githubusercontent.com/106346778/233453989-c7c8724b-ff69-4e87-b251-5e2741c8a71a.png"><img width="400" alt="Screenshot 2023-04-20 at 20 23 22" src="https://user-images.githubusercontent.com/106346778/233454535-35e6e453-cdbd-447c-9c92-04e2dabb974c.png"><img width="400" alt="Screenshot 2023-04-20 at 20 44 39" src="https://user-images.githubusercontent.com/106346778/233459050-d0bb3d60-7fa0-4337-890d-b2465397b592.png">|[Bron overgebruik lazy loading](https://web.dev/lcp-lazy-loading/?utm_source=lighthouse&utm_medium=lr) Lazy loading is een techniek om te voorkomen dat alle afbeeldingen tegelijkertijd worden geladen, wat kan leiden tot een trage laadtijd en een hoger data verbruik, maar overmatig gebruik kan een negatieve invloed hebben op de prestaties. Kortom,  het gebruik van lazy loading in deze img-tag zorgt er eigenlijk voor een slechtere gebruikerservaring omdat het dus niet direct wordt ingeladen, maar dit juist wel van belang is omdat de afbeelding de belangrijkste content is -> Zie Waterfall|
-| CLS | Afbeeldingselementen hebben geen width en height | De width en height in de html tag verwerken kan ervoor zorgen dat de afbeelding sneller wordt in geladen. 
-
-  
+| CLS | De CLS moet ten minsten 0.1s zijn of minder. Deze website heeft een CLS van 0.2s. Bron CLS](https://web.dev/cls/).
+<img width="316" alt="Screenshot 2023-04-20 at 20 51 17" src="https://user-images.githubusercontent.com/106346778/233460540-f9927d11-01a8-42e9-908c-45fcc30a8c94.png">
+ | |  
 | FCP  | Beperken van CSS: Bron: [(Link)](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=lr) & Doorlinken van kritieke verzoeken voorkomen  | [Bron view unused CSS] Overbodig css properties vermijden. (https://developer.chrome.com/docs/devtools/css/reference/#coverage)  |
 | SI  | Content Cell  |Content Cell  |
 | TBT  | Content Cell  |Content Cell  |

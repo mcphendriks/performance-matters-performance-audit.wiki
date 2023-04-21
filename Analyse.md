@@ -54,7 +54,12 @@ Het was voor ons nog niet helemaal duidelijk wat nou precies de metrics inhouden
 Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website, dus als je bijvoorbeeld ergens op klikt maar de muis wordt verplaatst of reageert niet.
 
 Wat is het? 
- [Link](https://web.dev/cls/)
+CLS is een meting die aangeeft hoeveel de pagina onverwacht beweegt tijdens het laden. Dus hoe hoger de CLS-score, hoe frustrerender de gebruikerservaring kan zijn. 
+[Link](https://web.dev/cls/)
+
+Wat is een goede CLS score?
+Een goede score is minder dan 0.1s.
+
 
 
 Bevindingen: 

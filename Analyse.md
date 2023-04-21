@@ -46,6 +46,19 @@ Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://page
 6. Bekijk welke _Opportunities_ en _Diagnostics_ zijn gevonden
 7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
 
+## Feedback retrospect test performance audit
+
+Het was voor ons nog niet helemaal duidelijk wat nou precies de metrics inhouden en daarom heeft ieder van ons 1 metric geanalyseerd. IK heb de Cumulative Layout Shift (CLS) geanalyseerd. 
+
+**Cumulative Layout Shift (CLS)** = 
+Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website, dus als je bijvoorbeeld ergens op klikt maar de muis wordt verplaatst of reageert niet.
+
+Wat is het? 
+ [Link](https://web.dev/cls/)
+
+
+Bevindingen: 
+
 #### Bronnen analysefase
 
 - [PageSpeed Insights](https://pagespeed.web.dev)

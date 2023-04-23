@@ -1,4 +1,4 @@
-# Analyseren 
+# Analyseren Dytter 🔍
 
 
 ## Doel van deze opdracht
@@ -7,17 +7,22 @@ Leerdoel: Optimizing the Critical render om de renderpresentaties te verbeteren
 
 Einddoel: Het verbeteren van de render presentaties van de site om de conversiepercentage verbeteren.
 
-In deze opdracht ga je leren een Performance Audit te doen met PageSpeed Insights, een open-source tool om de performance van websites te testen en te verbeteren. 
+In deze opdracht ga ik  leren een Performance Audit te doen met PageSpeed Insights, een open-source tool om de performance van websites te testen en te verbeteren. 
 
 ## Werkwijze
 
 Opdracht: Doe een Performance Audit op een bestaande website. Gebruik PageSpeed Insights om de audit (test/beoordeling) te doen en documenteer de bevindingen en wat zou kunnen worden verbeterd. 
 
 
+***
+
 ### Analyse
 Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://pagespeed.web.dev) om de performance van een bestaande website te testen. In de tabel staan de bevindingen gedocumenteerd.
 
 **Link resultaten:** [Link](https://pagespeed.web.dev/analysis/https-www-dytter-com/q67no8y6g3?form_factor=mobile)
+
+<img width="600" alt="Screenshot 2023-04-21 at 10 32 55" src="https://user-images.githubusercontent.com/106346778/233587463-92b14363-4c43-45b9-ac60-c62ffadda991.png">
+
 
 
 | Analyse Metrics | Bevindingen | Verbetering |
@@ -35,30 +40,64 @@ Tijdens de analyse heb ik gebruikt gemaakt van [PageSpeed Insights](https://page
 
 
 
-4. Analyseer deze Metrics:
-    - Largest Contentful Paint (LCP)
-    - Cumulative Layout Shift (CLS)
-    - First Contentful Paint (FCP)
-    - Speed Index (SI)
-    - Total Blocking Time (TBT)
-5. Lees per metrics wat het is, wat het meet en hoe je het zou kunnen verbeteren
-    - Kik _Learn more_ in de PageSpeed Insights  rapprt bij de Metrics
-6. Bekijk welke _Opportunities_ en _Diagnostics_ zijn gevonden
-7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
+ ## Analyseer Metrics:
+    ### - Largest Contentful Paint (LCP)
+
+(LCP) meet hoe snel een webpagina laadt. Het meet hoe lang het duurt voordat het grootste element op de pagina (zoals een afbeelding of video) zichtbaar wordt op het scherm. 
+
+Een LCP score van onder de 2 wordt als goed beschouwd.
+
+[Link](https://web.dev/lcp/)
+
+<img width="400" alt="Screenshot 2023-04-21 at 10 35 42" src="https://user-images.githubusercontent.com/106346778/233588424-8e22ac43-44cd-43f2-b4bc-016b7b20c07a.png">
+
+
+    ### - Cumulative Layout Shift (CLS)
+Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website, dus als je bijvoorbeeld ergens op klikt maar de muis wordt verplaatst of reageert niet.
+
+(CLS) is een meting die aangeeft hoeveel de pagina onverwacht beweegt tijdens het laden. Dus hoe hoger de CLS-score, hoe frustrerender de gebruikerservaring kan zijn. 
+
+[Link](https://web.dev/cls/)
+
+<img width="400" alt="Screenshot 2023-04-21 at 10 27 59" src="https://user-images.githubusercontent.com/106346778/233586242-50568015-fbcb-4987-acd2-6689453875c5.png">
+
+
+    ### - First Contentful Paint (FCP)
+(FCP) meet hoe snel de eerste inhoud van een webpagina verschijnt. Dit kan bijvoorbeeld tekst zijn, een afbeelding of een ander element. Een goede FCP score betekent dat gebruikers snel iets zien en dat de pagina begint te laden. 
+
+Een goede FCP score is onder de 2-3 seconden.
+
+[Link ](https://web.dev/fcp/)
+
+<img width="400" alt="Screenshot 2023-04-21 at 10 40 02" src="https://user-images.githubusercontent.com/106346778/233589148-385f7b99-568c-40a5-a01f-dfed6d5c3edc.png">
+
+
+    ### - Speed Index (SI)
+(SI) meet de algehele laadsnelheid van een webpagina meet. In tegenstelling (FCP) en (LCP) die enkel de snelheid meten van het eerste of grootste inhoudselement, meet SI hoe snel de hele pagina zichtbaar wordt voor de gebruiker. 
+
+ Een goede SI score is afhankelijk van de grootte van de pagina en de complexiteit ervan, maar over het algemeen wordt een score onder de 4-5 seconden beschouwd als goed.
+
+[Link](https://developer.mozilla.org/en-US/docs/Glossary/Speed_index)
+
+    ### - Total Blocking Time (TBT)
+(TBT) meet hoe lang een webpagina onbruikbaar is voor de gebruiker vanwege het laden van de pagina. Dit kan gebeuren wanneer scripts en andere elementen op de pagina de browser blokkeren en de gebruiker niet in staat stellen om te interageren met de pagina totdat deze volledig is geladen. 
+
+Een goede TBT score is afhankelijk van de grootte en complexiteit van de pagina, maar over het algemeen wordt een score onder de 300 milliseconden als goed beschouwd.
+
+<img width="400" alt="Screenshot 2023-04-21 at 10 50 00" src="https://user-images.githubusercontent.com/106346778/233591347-22c370ae-a972-48ab-9ab7-bfc45b79297e.png">
+
+
 
 ## Feedback retrospect test performance audit
 
-Het was voor ons nog niet helemaal duidelijk wat nou precies de metrics inhouden en daarom heeft ieder van ons 1 metric geanalyseerd. IK heb de Cumulative Layout Shift (CLS) geanalyseerd. 
+Tijdens de retrospect heb een aantal bevindingen opgemerkt: 
 
-**Cumulative Layout Shift (CLS)** = 
-Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website, dus als je bijvoorbeeld ergens op klikt maar de muis wordt verplaatst of reageert niet.
+Gebruik webp en avi afbeeldingsformaten, deze afbeeldingen hebben een lage resolutie(GB).
+De afbeeldingsformaten laden sneller en minder dataverbruik.  
 
-Wat is het? 
-CLS is een meting die aangeeft hoeveel de pagina onverwacht beweegt tijdens het laden. Dus hoe hoger de CLS-score, hoe frustrerender de gebruikerservaring kan zijn. 
-[Link](https://web.dev/cls/)
+font-display zorgt ervoor dat de tekst zichtbaar blijft voor de gebruikers. 
 
-Wat is een goede CLS score?
-Een goede score is minder dan 0.1s.
+
 
 
 
